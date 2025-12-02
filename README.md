@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+I'm Ranjit !! A student studying New Media at Toronto Metropolitan University interested in all things computers!
+
+I'm currently learning how to code with Javascript and Python, and also working on my UX design skills to hopefully land a career in UX design in the future :)
+
+My portfolio can be found at https://www.instagram.com/khelaverse/ and I can be contacted through there as well ! (also working on making this into a website... soon....... eventually........)
+
 <!--
 **khelaverse/khelaverse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
